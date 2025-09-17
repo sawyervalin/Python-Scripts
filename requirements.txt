@@ -1,0 +1,4 @@
+google-calendar-simple-api
+pyttsx3
+python-dateutil
+tzlocal
