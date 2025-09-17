@@ -1,10 +1,9 @@
-# Ignore Google API credentials and tokens
+# Secrets & tokens
 credentials.json
 token.pickle
-
-# Ignore temp audio
+# Audio artifacts
 *.wav
-
-# Ignore Python cache
+# Python cruft
 __pycache__/
 *.pyc
+.venv/

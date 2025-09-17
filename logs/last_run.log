@@ -1,0 +1,51 @@
+No suitable event found for today.
+Device 11 info: {'name': '24G1WG4 (NVIDIA High Definition Audio)', 'index': 11, 'hostapi': 2, 'max_input_channels': 0, 'max_output_channels': 2, 'default_low_input_latency': 0.0, 'default_low_output_latency': 0.003, 'default_high_input_latency': 0.0, 'default_high_output_latency': 0.01, 'default_samplerate': 48000.0}
+2
+No suitable event found for today.
+Device 11 info: {'name': '24G1WG4 (NVIDIA High Definition Audio)', 'index': 11, 'hostapi': 2, 'max_input_channels': 0, 'max_output_channels': 2, 'default_low_input_latency': 0.0, 'default_low_output_latency': 0.003, 'default_high_input_latency': 0.0, 'default_high_output_latency': 0.01, 'default_samplerate': 48000.0}
+2
+Scanning events for 2025-09-17
+Found 2 events for 2025-09-17
+Target 2025-09-16 23:02:00-07:00 already passed. Speaking now for 11:03 at 2025-09-16T23:03:00-07:00
+Traceback (most recent call last):
+  File "C:\Users\thesv\Python Scripts\alarm_from_calendar.py", line 146, in <module>
+    main()
+  File "C:\Users\thesv\Python Scripts\alarm_from_calendar.py", line 116, in main
+    today = datetime.now(tzlocal).date()
+                         ^^^^^^^
+NameError: name 'tzlocal' is not defined
+Traceback (most recent call last):
+  File "C:\Users\thesv\Python Scripts\alarm_from_calendar.py", line 146, in <module>
+    main()
+  File "C:\Users\thesv\Python Scripts\alarm_from_calendar.py", line 112, in main
+    event = get_first_timed_event_for_date(cal, tomorrow)
+                                           ^^^
+UnboundLocalError: cannot access local variable 'cal' where it is not associated with a value
+Traceback (most recent call last):
+  File "C:\Users\thesv\Python Scripts\alarm_from_calendar.py", line 146, in <module>
+    main()
+  File "C:\Users\thesv\Python Scripts\alarm_from_calendar.py", line 112, in main
+    event = get_first_timed_event_for_date(cal, tomorrow)
+                                           ^^^
+UnboundLocalError: cannot access local variable 'cal' where it is not associated with a value
+Traceback (most recent call last):
+  File "C:\Users\thesv\Python Scripts\alarm_from_calendar.py", line 146, in <module>
+    main()
+  File "C:\Users\thesv\Python Scripts\alarm_from_calendar.py", line 112, in main
+    event = get_first_timed_event_for_date(cal, tomorrow)
+                                           ^^^
+UnboundLocalError: cannot access local variable 'cal' where it is not associated with a value
+Traceback (most recent call last):
+  File "C:\Users\thesv\Python Scripts\alarm_from_calendar.py", line 146, in <module>
+    main()
+  File "C:\Users\thesv\Python Scripts\alarm_from_calendar.py", line 112, in main
+    event = get_first_timed_event_for_date(cal, tomorrow)
+                                           ^^^
+UnboundLocalError: cannot access local variable 'cal' where it is not associated with a value
+DEVICE 11 -> 24G1WG4 (NVIDIA High Definition Audio)
+Scanning events for 2025-09-17
+Found 1 events for 2025-09-17
+Next target: Pick up Bike, Dry Cleaning, See Quintin at 2025-09-17T10:00:00-07:00
+Speaking now for 2025-09-17 08:30:00-07:00
+[TTS] -> device 11: Alexa, set an alarm for 8 30 AM.
+[TTS] -> device 11: Alexa, set an alarm for 8 30 AM.
